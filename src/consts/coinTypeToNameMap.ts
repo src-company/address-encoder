@@ -189,6 +189,7 @@ export const nonEvmCoinTypeToNameMap = Object.freeze({
   '16754': ['ardr', 'Ardor'],
   '19167': ['flux', 'Flux'],
   '52752': ['celoLegacy', '[LEGACY] Celo'],
+  '74617': ['tac', 'Tacit'],
   '5655640': ['vlx', 'Velas'],
   '5718350': ['wan', 'Wanchain'],
   '5741564': ['waves', 'Waves'],

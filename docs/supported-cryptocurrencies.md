@@ -163,6 +163,7 @@ The following coins are supported:
 | 9004      | strk  | StarkNet       | keccak256-checksumed-hex                                           |
 | 16754     | ardr  | Ardor          | custom                                                             |
 | 19167     | flux  | Flux           | base58check P2PKH and P2SH, bech32 (Sprout shielded not supported) |
+| 74617     | tac   | Tacit          | bech32m and hex                                                    |
 | 5655640   | vlx   | Velas          | base58, no check                                                   |
 | 5718350   | wan   | Wanchain       | checksummed-hex                                                    |
 | 5741564   | waves | Waves          | base58                                                             |

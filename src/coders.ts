@@ -101,6 +101,7 @@ export { decodeStrkAddress, encodeStrkAddress } from './coin/strk.js'
 export { decodeStxAddress, encodeStxAddress } from './coin/stx.js'
 export { decodeSuiAddress, encodeSuiAddress } from './coin/sui.js'
 export { decodeSysAddress, encodeSysAddress } from './coin/sys.js'
+export { decodeTacAddress, encodeTacAddress } from './coin/tac.js'
 export { decodeTfuelAddress, encodeTfuelAddress } from './coin/tfuel.js'
 export {
   decodeThetaLegacyAddress,
